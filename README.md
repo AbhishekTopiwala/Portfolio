@@ -1,96 +1,70 @@
-# 🎯 QA Engineer Portfolio
+<div align="center">
 
-A modern, interactive portfolio website showcasing my journey as a Quality Assurance Engineer.
+# Abhishek Topiwala — QA Engineer Portfolio
 
-## 👨‍💻 About Me
+**A React-based portfolio website for presenting QA experience, technical skills, and selected work.**
 
-I'm **Abhishek Topiwala**, a detail-oriented QA Engineer specializing in manual, API, and regression testing. I break code to ensure your users don't have to.
+[🌐 Portfolio Website](https://abhishek-topiwala.vercel.app/) · [💼 LinkedIn](https://www.linkedin.com/in/abhishek-topiwala-b086b9247) · [🐙 GitHub](https://github.com/AbhishekTopiwala)
 
-## ✨ Features
-
-- **Modern Design**: Built with React and Tailwind CSS
-- **Responsive**: Works perfectly on all devices
-- **Interactive**: Smooth animations and transitions
-- **Fast**: Powered by Vite for blazing-fast performance
-- **Professional Sections**:
-  - Hero section with availability status
-  - About me with personal details
-  - Work experience timeline
-  - Technical skills showcase
-  - Education history
-  - Contact section with WhatsApp & email integration
-
-## 🛠️ Tech Stack
-
-- **Frontend**: React 18
-- **Styling**: Tailwind CSS
-- **Icons**: Lucide React
-- **Build Tool**: Vite
-- **Deployment**: GitHub Pages (soon)
-
-## 🚀 Quick Start
-
-### Prerequisites
-- Node.js (v14 or higher)
-- npm or yarn
-
-### Installation
-
-```bash
-# Clone the repository
-git clone https://github.com/AbhishekTopiwala/Portfolio.git
-
-# Navigate to project directory
-cd Portfolio
-
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-```
-
-The app will open at `http://localhost:5173`
-
-### Build for Production
-
-```bash
-npm run build
-```
-
-## 📫 Connect With Me
-
-- 💼 **LinkedIn**: [Abhishek Topiwala](https://linkedin.com/in/abhishek-topiwala-b086b9247)
-- 🐙 **GitHub**: [AbhishekTopiwala](https://github.com/AbhishekTopiwala)
-- 📧 **Email**: atopiwala01@gmail.com
-- 💬 **WhatsApp**: [Message Me](https://wa.me/917227801023)
-- 🌐 **QA Learning Hub**: [Learn QA](https://abhishektopiwala.github.io/qa-website/)
-
-## 📝 Experience Highlights
-
-- 🎮 **2+ Years** in QA Engineering
-- 🔍 **500+ Bugs** Found & Resolved
-- 🎯 **15+ Projects** Tested
-- 🛠️ **10+ Tools** Proficiency
-
-### Key Skills
-- Manual Testing
-- API Testing (Postman)
-- Load Testing
-- RTMP/SRT/RTSP Protocol Testing
-- Live Streaming Platforms
-- Mobile Game Testing
-- Jira & TestRail
-- Agile/Scrum Methodologies
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 🙏 Acknowledgments
-
-Built with ❤️ using modern web technologies to showcase my QA expertise.
+</div>
 
 ---
 
-**© 2026 Abhishek Topiwala** | QA Engineer | Breaking code since 2022 🐛
+## About this project
+
+This repository contains a single-page portfolio website implementation for presenting a Quality Assurance engineering profile. It includes an introduction, professional background, skills, education, and contact sections.
+
+## Highlights
+
+- Dark visual theme with cyan and blue accents.
+- Responsive layout with desktop navigation and a mobile menu.
+- Sections for introduction, about, experience, skills, education, and contact.
+- Scroll-aware navigation and animated visual elements.
+- Downloadable resume PDF from the public assets.
+- Links to professional and project profiles.
+
+## Built with
+
+- React 18
+- Vite
+- Tailwind CSS
+- Lucide React icons
+
+## Run locally
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Setup
+
+~~~bash
+git clone https://github.com/AbhishekTopiwala/Portfolio.git
+cd Portfolio
+npm install
+npm run dev
+~~~
+
+Vite displays the local development URL in the terminal.
+
+### Production build
+
+~~~bash
+npm run build
+npm run preview
+~~~
+
+## Related work
+
+- [QA Learning Hub](https://abhishektopiwala.github.io/qa-learning-hub/)
+- [Live Portfolio](https://abhishek-topiwala.vercel.app/)
+- [LinkedIn](https://www.linkedin.com/in/abhishek-topiwala-b086b9247)
+
+---
+
+<div align="center">
+
+Designed to present a practical approach to software quality and testing.
+
+</div>
